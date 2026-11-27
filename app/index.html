@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PriceSlash Friday — Real Black Friday Deals, Checked 27 Nov 2026</title>
+<meta name="description" content="42 real Black Friday deals across 5 stores, each price-checked 27 Nov 2026, with the same product compared across stores and a price trail on every deal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23d61f2c'/%3E%3Ctext x='8' y='12' font-size='11' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3E%25%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="kicker">BLACK FRIDAY · 27 NOV 2026 · CYBER MONDAY TO 30 NOV</p>
+    <h1><span class="brand">Price<span class="slash">Slash</span></span> <span class="friday">Friday</span></h1>
+    <p class="tagline">Same product. Every store. The receipt to prove it.</p>
+    <p class="hero-sub">No “trust the badge” deals. Every card shows the price trail and the evidence behind its grade — and eight products are priced at two or more stores, side by side, so you can see which store actually wins.</p>
+    <div class="stats">
+      <div class="stat"><b id="stat-deals">–</b><span>deals checked</span></div>
+      <div class="stat"><b id="stat-stores">–</b><span>stores</span></div>
+      <div class="stat"><b id="stat-lows">–</b><span>new lows</span></div>
+      <div class="stat"><b id="stat-biggest">–</b><span>biggest cut</span></div>
+      <div class="stat"><b id="stat-groups">–</b><span>cross-store matchups</span></div>
+    </div>
+    <div id="hero-compare" class="hero-compare"></div>
+    <p class="checked" id="checked-line"></p>
+  </div>
+</header>
+
+<section class="filters" aria-label="Search and filter deals">
+  <input id="f-search" type="search" placeholder="Search deals — try “AirPods”, “OLED”, “Dyson”…" aria-label="Search deals">
+  <label>Category <select id="f-category" aria-label="Filter by category"></select></label>
+  <label>Store <select id="f-store" aria-label="Filter by store"></select></label>
+  <label>Min. discount <select id="f-discount" aria-label="Filter by minimum discount">
+    <option value="0">Any</option><option value="20">20%+</option><option value="30">30%+</option><option value="40">40%+</option><option value="50">50%+</option>
+  </select></label>
+  <label>Sort <select id="f-sort" aria-label="Sort deals">
+    <option value="discount">Biggest discount</option><option value="saving">Biggest saving ($)</option><option value="priceAsc">Price: low to high</option><option value="priceDesc">Price: high to low</option>
+  </select></label>
+  <button id="f-reset" type="button">Reset</button>
+</section>
+
+<main>
+  <div id="view"></div>
+  <section id="main-list">
+    <div class="list-head"><h2>All Black Friday deals</h2><p id="result-count" aria-live="polite"></p></div>
+    <div id="grid" class="grid"></div>
+  </section>
+  <div id="compare-slot"></div>
+</main>
+
+<footer>
+  <p><b>How prices were checked.</b> An agent read each price at the store or in a deals source that names the store on 27 Nov 2026; every card names its source and the time it was checked. “View at Store” opens the store’s search for that exact product. Prices can move — check the store page before you buy.</p>
+  <p><b>Grades, honestly:</b> NEW LOW means a source called it the lowest price ever tracked. STRONG DEAL is a big cut with the receipts. GOOD DEAL is a real but modest cut. ROUTINE SALE is a small cut or a price that is still beaten elsewhere. The “why this grade” line on each card names the evidence.</p>
+  <p class="foot-note">PriceSlash Friday — an independent deal finder. Not affiliated with Amazon, Best Buy, Walmart, Target or Costco.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
